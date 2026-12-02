@@ -34,7 +34,7 @@ section#login {
     overflow: hidden;
 
     background-color: white;
-    width: 290px;
+    width: 300px;
     height: 500px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.532);
@@ -66,14 +66,31 @@ div#formulario > p {
 }
 
 #label-email {
-    margin-right: 25px;
+    margin-right: 30px;
+    margin-left: 5px;
+}
+
+#label-senha {
+    margin-right: 5px;
+    margin-left: 5px;
+}
+
+form > div.campo {
+    margin: 5px 0px;
+    background-color: #2c706d;
+    border-radius: 5px;
+    width: 100%;
+    height: 30px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
 }
 
 form > input {
     display: block;
     font-size: 1em;
     margin-top: 3px;
-    width: 90%;
+    width: 100%;
     height: 30px;
     background-color: #49a09d;
     color: white;
@@ -91,7 +108,7 @@ form > a.botao {
     text-align: center;
     font-size: 1em;
     text-decoration: none;
-    width: 90%;
+    width: 100%;
     height: 30px;
     padding-top: 5px;
     margin-top: 5px;
@@ -109,7 +126,7 @@ form > a.botao:hover {
 .diferente {
     font-size: 1em;
     margin-top: 3px;
-    width: 90%;
+    width: 100%;
     height: 30px;
     background-color: #49a09d;
     color: black;
