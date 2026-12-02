@@ -106,12 +106,26 @@ form > a.botao:hover {
     background-color: #6cd3cf;
 }
 
-form > a.botao > span {
-    font-size: 0.8em;
+.diferente {
+    font-size: 1em;
+    margin-top: 3px;
+    width: 90%;
+    height: 30px;
+    background-color: #49a09d;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
 }
 
-form > span {
-        display: inline-block;
-        float: right;
-        margin-top: -25px;
+.diferente:hover, .diferente > a:hover {
+    background-color: #2d6462;
+    color: white;
+}
+
+.diferente > a {
+    text-decoration: none;
+    color: black;
 }
