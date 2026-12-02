@@ -86,25 +86,14 @@ form > input[type="submit"]:hover, form > input[type="reset"]:hover {
     background-color: #2d6462;
 }
 
-<<<<<<< HEAD
-.campo, form > a.botao {
-=======
 form > a.botao {
->>>>>>> parent of 57d32b2 (Revert "finalizando o projeto login")
     display: block;
     text-align: center;
     font-size: 1em;
     text-decoration: none;
-<<<<<<< HEAD
-    color: white;
-    width: 90%;
-    height: 30px;
-    padding-top: 3px;
-=======
     width: 90%;
     height: 30px;
     padding-top: 5px;
->>>>>>> parent of 57d32b2 (Revert "finalizando o projeto login")
     margin-top: 5px;
     background-color: white;
     color: #2d6462;
@@ -113,32 +102,6 @@ form > a.botao {
     cursor: pointer;
 }
 
-<<<<<<< HEAD
-.campo, form > a.botao:hover {
-    background-color: #6cd3cf;
-}
-
-.campo {
-    position: relative;
-    display: flex;
-    align-items: center;
-    margin-bottom: 12px;
-}
-
-.campo input, .campo a.botao {
-    width: 100%;
-    padding: 40px;
-}
-
-.campo .material-icons {
-    position: absolute;
-    right: 50x;
-    top: 50%;
-    transform: translateY(-50%);
-    pointer-events: none;
-    font-size: 1.1em;
-}
-=======
 form > a.botao:hover {
     background-color: #6cd3cf;
 }
@@ -151,5 +114,3 @@ form > span {
         display: inline-block;
         float: right;
         margin-top: -25px;
-}
->>>>>>> parent of 57d32b2 (Revert "finalizando o projeto login")

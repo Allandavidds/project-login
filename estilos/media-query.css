@@ -36,7 +36,7 @@ Big Desktop Devices: 1201px and above
         float: right;
         margin-top: -28px;
         margin-right: 17px;
-    }
+        }
 }
 
 @media screen and (min-width: 993px) {
@@ -74,5 +74,5 @@ Big Desktop Devices: 1201px and above
         display: inline-block;
         float: right;
         margin-top: -50px;
+        }
     }
-}
